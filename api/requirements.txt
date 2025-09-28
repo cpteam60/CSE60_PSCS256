@@ -1,0 +1,30 @@
+# FastAPI and web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.12.1
+psycopg2-binary==2.9.10
+
+# AI and Machine Learning
+openai==1.109.1
+anthropic==0.68.0
+Pillow==11.3.0
+
+# AI models for computer vision
+ultralytics>=8.0.0  # For YOLOv8
+transformers>=4.35.0  # For CLIP
+torch>=2.0.0          # PyTorch for AI models
+
+# Configuration and validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# HTTP client
+httpx==0.28.1
+
+# Development and testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
