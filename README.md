@@ -484,22 +484,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For support, email support@example.com or join our Slack channel.
 
-## 🔮 Roadmap
-
-### Phase 3: Advanced Features
-- [ ] Real-time video analysis
-- [ ] Advanced image editing tools
-- [ ] Voice input/output
-- [ ] Multi-user collaboration
-- [ ] Advanced analytics dashboard
-
-### Phase 4: Enterprise Features
-- [ ] SSO integration
-- [ ] Advanced user management
-- [ ] Custom model training
-- [ ] API rate limiting
-- [ ] Advanced security features
-
----
-
 **Built with ❤️ for Quality Education (SDG-4)**
